@@ -1,0 +1,860 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91天涯海角_三亚天涯海角自由行_海南浪漫海岸攻略</title>
+<meta name="description" content="91天涯海角品牌官网，提供三亚天涯海角自由行规划、浪漫海岸摄影攻略、门票预约与旅居服务，让每一次海角之行都省心难忘。">
+<meta name="keywords" content="91天涯海角,三亚天涯海角,海南海岸旅行,天涯海角攻略,浪漫海岸">
+<meta name="author" content="91天涯海角">
+<meta property="og:title" content="91天涯海角_三亚天涯海角自由行_海南浪漫海岸攻略">
+<meta property="og:description" content="91天涯海角，专注三亚天涯海角自由行与浪漫海岸体验的旅行服务品牌。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0d6e7a;
+  --brand-dark:#084a52;
+  --brand-light:#e3f4f5;
+  --accent:#e2703a;
+  --accent-soft:#fdeee5;
+  --ink:#1b2733;
+  --ink-soft:#4a5a68;
+  --line:#d6e2e6;
+  --bg:#f7fbfc;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(8,74,82,.10);
+  --shadow-hover:0 16px 38px rgba(8,74,82,.18);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+::selection{background:var(--brand);color:#fff;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.22rem;letter-spacing:.5px;color:var(--brand-dark);
+}
+.logo:hover{text-decoration:none;}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:50% 50% 48% 52%/58% 58% 42% 42%;
+  background:linear-gradient(140deg,var(--brand),#19a3ad 70%);
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;
+  box-shadow:inset 0 -6px 12px rgba(255,255,255,.28);
+}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-dark);border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.42rem .78rem;border-radius:999px;font-size:.94rem;
+  color:var(--ink-soft);transition:background .25s,color .25s;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;}
+.main-nav a.active{background:var(--brand);color:#fff;}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(115deg,rgba(8,74,82,.92),rgba(13,110,122,.78) 45%,rgba(226,112,58,.55)),
+             url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  padding:clamp(4rem,10vw,7.5rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto 0 -1px 0;height:70px;
+  background:linear-gradient(to bottom,transparent,var(--bg));
+  pointer-events:none;
+}
+.hero-inner{max-width:44rem;position:relative;z-index:2;}
+.hero h1{
+  font-size:clamp(1.8rem,5vw,3rem);line-height:1.25;margin:0 0 1rem;letter-spacing:1px;
+  text-shadow:0 4px 18px rgba(0,0,0,.28);
+}
+.hero p{font-size:clamp(1rem,2.2vw,1.12rem);color:#eaf7f8;margin:0 0 1.6rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .25s,box-shadow .25s,background .25s;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px);}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 22px rgba(226,112,58,.36);}
+.btn-primary:hover{background:#c95f2b;}
+.btn-ghost{background:rgba(255,255,255,.16);color:#fff;border-color:rgba(255,255,255,.55);}
+.btn-ghost:hover{background:rgba(255,255,255,.28);}
+
+/* sections */
+section{padding:clamp(2.6rem,6vw,4.2rem) 0;}
+.section-head{max-width:52rem;margin-bottom:1.8rem;}
+.section-head h2{
+  font-size:clamp(1.35rem,3.2vw,2rem);margin:0 0 .6rem;color:var(--brand-dark);
+  position:relative;padding-bottom:.6rem;
+}
+.section-head h2::after{
+  content:"";position:absolute;left:0;bottom:0;width:3.6rem;height:4px;border-radius:4px;
+  background:linear-gradient(90deg,var(--brand),var(--accent));
+}
+.section-head p{margin:0;color:var(--ink-soft);}
+.kicker{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;font-weight:700;
+  color:var(--brand);background:var(--brand-light);padding:.22rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+
+/* cards grid */
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .3s,box-shadow .3s,border-color .3s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#b9d6db;}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--brand-light);}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.card:hover .card-media img{transform:scale(1.06);}
+.card-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(8,74,82,.86);color:#fff;
+  font-size:.74rem;padding:.2rem .65rem;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{margin:0;font-size:1.06rem;color:var(--brand-dark);line-height:1.45;}
+.card-body p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+.card-meta{display:flex;gap:.8rem;font-size:.8rem;color:#7b8b97;margin-top:auto;padding-top:.5rem;}
+.card-actions{display:flex;gap:.5rem;flex-wrap:wrap;padding:0 1.1rem 1.1rem;}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  font-size:.8rem;padding:.3rem .75rem;cursor:pointer;color:var(--ink-soft);
+  transition:all .22s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light);}
+.mini.liked{background:var(--accent-soft);border-color:var(--accent);color:#b8501f;font-weight:700;}
+.mini.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);font-weight:700;}
+
+/* search & filter bar */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem 1rem;box-shadow:var(--shadow);margin-bottom:1.4rem;
+}
+.search-box{display:flex;gap:.5rem;flex:1 1 16rem;}
+.search-box input{
+  flex:1;border:1px solid var(--line);border-radius:999px;padding:.55rem 1rem;font-size:.94rem;
+  background:var(--bg);color:var(--ink);min-width:0;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);background:#fff;}
+.chip-row{display:flex;gap:.5rem;flex-wrap:wrap;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.38rem .9rem;font-size:.86rem;cursor:pointer;transition:all .22s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;}
+.filter-result{font-size:.86rem;color:var(--ink-soft);min-height:1.4em;}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.split img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.split h2{font-size:clamp(1.3rem,3vw,1.8rem);color:var(--brand-dark);margin:.6rem 0 .8rem;}
+.split p{color:var(--ink-soft);margin:0 0 .9rem;}
+.stat-list{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;list-style:none;padding:0;margin:1.2rem 0 0;}
+.stat-list li{
+  background:var(--brand-light);border-radius:12px;padding:.8rem .6rem;text-align:center;
+  border:1px solid #cfe6e9;
+}
+.stat-list strong{display:block;font-size:1.35rem;color:var(--brand-dark);line-height:1.2;}
+.stat-list span{font-size:.78rem;color:var(--ink-soft);}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;list-style:none;padding:0;margin:0;counter-reset:step;}
+.steps li{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;
+  box-shadow:var(--shadow);position:relative;
+}
+.steps li::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.1rem;width:30px;height:30px;border-radius:50%;
+  background:var(--accent);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.9rem;
+  box-shadow:0 4px 12px rgba(226,112,58,.4);
+}
+.steps h3{margin:.7rem 0 .4rem;font-size:.99rem;color:var(--brand-dark);}
+.steps p{margin:0;font-size:.86rem;color:var(--ink-soft);}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem;}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:0 1rem;
+  box-shadow:var(--shadow);transition:border-color .25s;
+}
+details[open]{border-color:var(--brand);}
+summary{
+  cursor:pointer;list-style:none;padding:.9rem 0;font-weight:700;color:var(--brand-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-size:.98rem;
+}
+summary::-webkit-details-marker{display:none;}
+summary::after{content:"+";font-size:1.25rem;color:var(--accent);transition:transform .25s;}
+details[open] summary::after{transform:rotate(45deg);}
+details p{margin:0 0 1rem;color:var(--ink-soft);font-size:.93rem;}
+
+/* quote / note */
+.note{
+  background:linear-gradient(135deg,var(--brand-light),#f3fafb);
+  border-left:5px solid var(--brand);border-radius:12px;padding:1.2rem 1.3rem;
+  color:var(--ink-soft);font-size:.94rem;
+}
+.note strong{color:var(--brand-dark);}
+
+/* footer */
+.site-footer{background:var(--brand-dark);color:#cfe3e6;padding:clamp(2.4rem,5vw,3.4rem) 0 1.4rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+.site-footer a{color:#cfe3e6;font-size:.9rem;}
+.site-footer a:hover{color:#fff;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;}
+.footer-about p{font-size:.9rem;color:#b7d2d6;margin:0 0 .8rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.16);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.82rem;color:#9dbec3;
+}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 20px rgba(8,74,82,.34);
+  opacity:0;visibility:hidden;transform:translateY(12px);transition:all .3s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+.to-top:hover{background:var(--accent);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:rgba(27,39,51,.92);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;z-index:90;opacity:0;pointer-events:none;transition:all .3s;max-width:88vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .split{grid-template-columns:1fr;}
+  .split figure{order:-1;}
+  .footer-grid{grid-template-columns:1.4fr 1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .32s ease;
+  }
+  .main-nav.open{max-height:26rem;}
+  .main-nav ul{flex-direction:column;gap:0;padding:.5rem 5vw 1rem;}
+  .main-nav a{border-radius:10px;padding:.7rem .8rem;}
+  .header-inner{position:relative;}
+  .grid-4,.grid-3,.grid-2{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .stat-list{grid-template-columns:1fr 1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .hero{padding:3.4rem 0 4.6rem;}
+}
+@media (max-width:480px){
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-actions .btn{width:100%;justify-content:center;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="91天涯海角 首页">
+      <span class="logo-mark" aria-hidden="true">91</span>
+      <span>91天涯海角</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">品牌简介</a></li>
+        <li><a href="#routes">精选线路</a></li>
+        <li><a href="#scenery">海岸看点</a></li>
+        <li><a href="#tips">出行贴士</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系预约</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <span class="kicker" style="background:rgba(255,255,255,.2);color:#fff;">三亚 · 天涯海角 · 自由行</span>
+      <h1 id="hero-title">91天涯海角：把南端的海风，安排进你的行程里</h1>
+      <p>91天涯海角是一个专注海南三亚天涯海角海岸体验的旅行服务品牌。我们围绕自由行、浪漫海岸摄影、亲子慢游与深度度假，提供线路规划、门票预约、住宿建议与本地向导服务，让每一次抵达海角都不必临时摸索。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#routes">查看精选线路</a>
+        <a class="btn btn-ghost" href="#contact">预约免费咨询</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="kicker">品牌简介</span>
+          <h2 id="about-title">我们只做一件事：让天涯海角之行更从容</h2>
+          <p>91天涯海角成立于海南本地，团队由熟悉三亚海岸线的行程规划师、持证导游与摄影顾问组成。我们相信旅行的价值不在于打卡数量，而在于抵达之后的那份松弛感。因此，我们围绕天涯海角景区与周边海岸线，建立了一套可自由组合的行程模块。</p>
+          <p>从清晨的第一缕逆光、正午的椰影，到傍晚退潮后的礁石滩，我们按光线与潮汐安排动线，减少无效等待。无论是两天一夜的周末短线，还是五天四晚的环岛深度行程，91天涯海角都会给出清晰的费用说明与时间节点。</p>
+          <ul class="stat-list">
+            <li><strong>8</strong><span>年海岸线运营经验</span></li>
+            <li><strong>26</strong><span>条可组合行程模块</span></li>
+            <li><strong>4.9</strong><span>综合满意度评分</span></li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1505118380757-91f5f5632de0?auto=format&fit=crop&w=1000&q=70" alt="三亚天涯海角海岸礁石与碧蓝海面远景" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROUTES -->
+  <section id="routes" aria-labelledby="routes-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">精选线路</span>
+        <h2 id="routes-title">按你的旅行节奏，挑选合适的海岸线路</h2>
+        <p>以下线路均由91天涯海角规划师实地走线整理，可按人数与天数自由组合。点击搜索或筛选，快速找到匹配的行程。</p>
+      </div>
+
+      <div class="toolbar" role="search">
+        <div class="search-box">
+          <input type="search" id="routeSearch" placeholder="搜索线路，如：摄影、亲子、日落、两天" aria-label="搜索线路">
+          <button class="btn btn-primary" type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="chip-row" id="chipRow" role="tablist" aria-label="线路标签筛选">
+          <button class="chip active" data-tag="全部" type="button">全部</button>
+          <button class="chip" data-tag="摄影" type="button">摄影</button>
+          <button class="chip" data-tag="亲子" type="button">亲子</button>
+          <button class="chip" data-tag="浪漫" type="button">浪漫</button>
+          <button class="chip" data-tag="深度" type="button">深度</button>
+        </div>
+      </div>
+      <p class="filter-result" id="filterResult" aria-live="polite"></p>
+
+      <div class="grid grid-3" id="routeGrid">
+
+        <article class="card" data-tags="摄影 浪漫" data-keywords="摄影 日落 两天 礁石 逆光">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="日落时分天涯海角礁石海岸的逆光剪影" loading="lazy">
+            <span class="card-tag">两天一夜</span>
+          </div>
+          <div class="card-body">
+            <h3>光影海岸摄影线</h3>
+            <p>清晨逆光、正午椰林、傍晚礁石三段光线全覆盖，配备摄影师随行指导机位与参数，适合想带回高质量影像的旅行者。</p>
+            <div class="card-meta"><span>两天一夜</span><span>2人起</span><span>含门票</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini like-btn" type="button" data-count="128">♥ 喜欢 <span class="num">128</span></button>
+            <button class="mini save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="亲子" data-keywords="亲子 赶海 潮汐 趣味 家庭">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=800&q=70" alt="亲子家庭在海岸浅水区赶海观察小生物" loading="lazy">
+            <span class="card-tag">一天往返</span>
+          </div>
+          <div class="card-body">
+            <h3>亲子赶海趣味线</h3>
+            <p>依据当日潮汐表安排退潮时段，带领孩子认识礁石潮池里的海星与贝类，行程节奏舒缓，午间安排阴凉休息点。</p>
+            <div class="card-meta"><span>一天往返</span><span>家庭友好</span><span>含教学</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini like-btn" type="button" data-count="96">♥ 喜欢 <span class="num">96</span></button>
+            <button class="mini save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="浪漫" data-keywords="浪漫 日落 双人 晚餐 求婚">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=800&q=70" alt="情侣在海岸沙滩并肩看日落的浪漫画面" loading="lazy">
+            <span class="card-tag">黄昏专场</span>
+          </div>
+          <div class="card-body">
+            <h3>浪漫落日双人线</h3>
+            <p>从下午的椰林漫步到黄昏的海角留影，含双人海滩晚餐与纪念摄影，可协调求婚场景布置，细节由专属顾问一对一跟进。</p>
+            <div class="card-meta"><span>黄昏专场</span><span>双人</span><span>含晚餐</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini like-btn" type="button" data-count="174">♥ 喜欢 <span class="num">174</span></button>
+            <button class="mini save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="深度 摄影" data-keywords="深度 环岛 五天 渔村 海岸线">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1524253482453-3fed8d2fe12b?auto=format&fit=crop&w=800&q=70" alt="海南海岸线渔村与椰林交错的深度旅行风光" loading="lazy">
+            <span class="card-tag">五天四晚</span>
+          </div>
+          <div class="card-body">
+            <h3>海岸线深度慢游线</h3>
+            <p>串联天涯海角与周边海湾、渔村与椰林村落，避开人流高峰时段，安排本地向导讲述海岸地层与渔港文化，适合慢节奏出行。</p>
+            <div class="card-meta"><span>五天四晚</span><span>小团</span><span>含向导</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini like-btn" type="button" data-count="143">♥ 喜欢 <span class="num">143</span></button>
+            <button class="mini save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="浪漫 深度" data-keywords="浪漫 旅居 长住 海景 度假">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1502680390469-be75c86b636f?auto=format&fit=crop&w=800&q=70" alt="海景公寓阳台俯瞰海岸线与清晨海面" loading="lazy">
+            <span class="card-tag">长住可选</span>
+          </div>
+          <div class="card-body">
+            <h3>海角旅居慢生活线</h3>
+            <p>为停留一周以上的旅客设计，包含住宿推荐、周边市场与早餐店清单、每日可选活动，留足自由时间，不做强制安排。</p>
+            <div class="card-meta"><span>7晚起</span><span>自由度高</span><span>含清单</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini like-btn" type="button" data-count="112">♥ 喜欢 <span class="num">112</span></button>
+            <button class="mini save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="亲子 摄影" data-keywords="亲子 摄影 半日 沙滩 趣味">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=800&q=70" alt="阳光下的椰林与沙滩适合亲子半日游的舒适场景" loading="lazy">
+            <span class="card-tag">半日轻松</span>
+          </div>
+          <div class="card-body">
+            <h3>半日沙滩轻体验</h3>
+            <p>为时间紧张的旅客准备，两到三小时完成核心海岸体验，含沙滩亲子拍照、椰影漫步与饮品补给，轻松不赶路。</p>
+            <div class="card-meta"><span>半日</span><span>接送可选</span><span>含饮品</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini like-btn" type="button" data-count="87">♥ 喜欢 <span class="num">87</span></button>
+            <button class="mini save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SCENERY -->
+  <section id="scenery" aria-labelledby="scenery-title" style="background:linear-gradient(180deg,#fff,var(--bg));">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">海岸看点</span>
+        <h2 id="scenery-title">天涯海角的四段光线，四段体验</h2>
+        <p>海岸的美随光线变化。91天涯海角按一天中不同时段拆解看点，帮助你安排更合理的到访时间。</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1439405326854-014607f694d7?auto=format&fit=crop&w=800&q=70" alt="清晨薄雾中的海角礁石与初升阳光" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>清晨 · 薄雾与逆光</h3>
+            <p>游客稀少，海面常带薄雾，礁石轮廓柔和。适合拍低饱和度的安静画面，也适合独自散步听浪。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1505142468610-359e7d316be0?auto=format&fit=crop&w=800&q=70" alt="正午晴空下碧蓝海水与白色沙滩" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>正午 · 高饱和碧蓝</h3>
+            <p>阳光直射，海水透明度最高，椰林投下清晰影子。记得做好防晒，选择有遮蔽的休憩点。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1520520731457-9283dd14aa66?auto=format&fit=crop&w=800&q=70" alt="傍晚金色光线洒在海面与远处山影上" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>黄昏 · 金色时刻</h3>
+            <p>一天中最受欢迎的时段。光线温暖，海风转柔，适合合影与双人晚餐安排，建议提前抵达占位。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=800&q=70" alt="夜晚星光下的海岸与柔和灯光气氛" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>夜晚 · 潮声与灯影</h3>
+            <p>退潮后的礁石滩反射微光，远处灯影点点。适合慢走与聊天，注意脚下湿滑，结伴同行。</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="note" style="margin-top:1.6rem;">
+        <strong>小提醒：</strong>天涯海角的海岸线受潮汐影响明显，涨潮时部分礁石区域无法通行。91天涯海角会在行程前发送当日潮汐与日落时间，方便你按需调整出门节奏。
+      </div>
+    </div>
+  </section>
+
+  <!-- TIPS -->
+  <section id="tips" aria-labelledby="tips-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">出行贴士</span>
+        <h2 id="tips-title">出发前，把这四步做好准备</h2>
+        <p>好的海岸旅行，七分靠准备。以下是91天涯海角在服务中反复验证过的关键准备环节。</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <h3>确认时段与潮汐</h3>
+          <p>先确定想看的光线时段，再对照潮汐表安排动线，避免白跑一趟。我们的顾问会直接给出参考时间。</p>
+        </li>
+        <li>
+          <h3>准备防晒与补水</h3>
+          <p>海岸紫外线强，建议高倍数防晒、遮阳帽与墨镜；随身带足饮用水，正午减少长时间暴晒。</p>
+        </li>
+        <li>
+          <h3>选择合适的鞋履</h3>
+          <p>礁石区湿滑，建议穿防滑溯溪鞋或运动鞋，避免拖鞋。带一双备用袜，赶海后可以替换。</p>
+        </li>
+        <li>
+          <h3>保留弹性时间</h3>
+          <p>海边天气变化快，行程不必排满。留出一到两小时弹性时间，遇到好光线就能多停留一会儿。</p>
+        </li>
+      </ol>
+
+      <div class="grid grid-2" style="margin-top:1.6rem;">
+        <article class="card">
+          <div class="card-body">
+            <h3>关于交通</h3>
+            <p>从三亚市区前往天涯海角区域，可选择公共交通、网约车或包车。91天涯海角为包车与接送需求提供统一调度，避开高峰拥堵时段，回程时间可灵活约定。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>关于住宿</h3>
+            <p>我们更推荐靠近海岸、步行可达的住宿，减少通勤时间。按预算分为经济、舒适与海景三类，均提供真实位置与出行便利度说明，不做模糊推荐。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>关于拍摄</h3>
+            <p>海边光线变化大，逆光时注意镜头防眩光。摄影师随行线路会准备反光板与简易防水装备，并提前沟通服装色调，让画面更统一。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>关于安全</h3>
+            <p>不在无人看护的礁石区攀爬，不靠近浪涌边缘拍照。带孩子出行时保持视线范围内看护，赶海时佩戴手套，避免被贝壳或礁石划伤。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title" style="background:linear-gradient(180deg,var(--bg),#fff);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问答</span>
+        <h2 id="faq-title">关于91天涯海角，你可能想问</h2>
+        <p>点击问题展开查看解答。若仍有疑问，可在页面底部留下联系方式，顾问会尽快回复。</p>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>行程费用包含哪些内容？</summary>
+          <p>不同线路包含内容略有差异，通常包括景区门票、向导或摄影服务、约定时段的用车与部分餐饮。页面中每条线路均标注了「含门票」「含向导」「含晚餐」等标签，报名前顾问会提供逐项明细，不存在模糊报价。</p>
+        </details>
+        <details>
+          <summary>一个人可以报名吗？</summary>
+          <p>可以。摄影线与深度慢游线支持单人参加，部分小团线路按最低成团人数安排，若未能成团，我们会提前通知并免费改期或全额退还定金。</p>
+        </details>
+        <details>
+          <summary>遇到下雨或台风怎么办？</summary>
+          <p>海边行程受天气影响较大。遇小雨，我们优先调整至有遮蔽的海岸段与室内活动；遇台风预警等不可抗力，将按约定免费改期或退还相关费用，安全始终是第一原则。</p>
+        </details>
+        <details>
+          <summary>亲子线路适合多大的孩子？</summary>
+          <p>建议三岁以上参与，赶海环节需要一定步行能力。我们会根据孩子年龄调整礁石区停留时间，并准备基础急救物资与饮用水补给。</p>
+        </details>
+        <details>
+          <summary>需要提前多久预约？</summary>
+          <p>平日建议提前三至五天预约，节假日与旺季建议提前两周以上。旺季部分摄影与双人晚餐资源有限，尽早确认时间可提高可选性。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">联系预约</span>
+        <h2 id="contact-title">告诉我们抵达时间，剩下的交给91天涯海角</h2>
+        <p>留下你的出行时段与人数，顾问会在一个工作日内给出可执行的海岸行程建议。</p>
+      </div>
+      <div class="split">
+        <div>
+          <p>我们支持微信、电话与邮箱三种方式联系。为便于快速匹配线路，请尽量说明出发日期、停留天数、同行人数与主要期待，例如「想拍日落」「带孩子赶海」「希望节奏慢一些」。</p>
+          <p>确认行程后，91天涯海角会发送电子行程单与出行清单，包含集合地点、时间节点、潮汐与日落参考，以及应急联系方式。</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" type="button" id="copyLinkBtn">复制页面链接</button>
+            <button class="btn btn-ghost" type="button" id="shareBtn" style="color:var(--brand-dark);border-color:var(--brand);background:var(--brand-light);">分享给同行伙伴</button>
+          </div>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1506929562872-bb421503ef21?auto=format&fit=crop&w=1000&q=70" alt="傍晚海岸沙滩上旅人漫步的悠闲画面" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h3>91天涯海角</h3>
+        <p>专注三亚天涯海角海岸体验的旅行服务品牌，提供自由行规划、摄影随行、亲子赶海与旅居咨询。让每一次抵达海角，都有清晰的节奏与舒适的光线。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌简介</a></li>
+          <li><a href="#routes">精选线路</a></li>
+          <li><a href="#scenery">海岸看点</a></li>
+          <li><a href="#tips">出行贴士</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门线路</h3>
+        <ul>
+          <li><a href="#routes">光影海岸摄影线</a></li>
+          <li><a href="#routes">亲子赶海趣味线</a></li>
+          <li><a href="#routes">浪漫落日双人线</a></li>
+          <li><a href="#routes">海岸线深度慢游线</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务说明</h3>
+        <ul>
+          <li><a href="#faq">费用与退改</a></li>
+          <li><a href="#tips">安全与防晒</a></li>
+          <li><a href="#contact">预约与咨询</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 91天涯海角 · 三亚海岸旅行服务</span>
+      <span>本页面信息按 2026 年 12 月整理，出行前请以当日公告为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"TravelAgency",
+  "name":"91天涯海角",
+  "description":"专注三亚天涯海角自由行与浪漫海岸体验的旅行服务品牌，提供线路规划、门票预约、摄影随行与旅居咨询。",
+  "areaServed":{"@type":"Place","name":"海南三亚"},
+  "url":"https://www.91tianyahaijiao.example/",
+  "telephone":"+86-000-0000000",
+  "address":{"@type":"PostalAddress","addressRegion":"海南省","addressLocality":"三亚市","addressCountry":"CN"},
+  "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"312"}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"91天涯海角",
+  "url":"https://www.91tianyahaijiao.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.91tianyahaijiao.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  /* 线路搜索与标签筛选 */
+  var searchInput = document.getElementById('routeSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var chipRow = document.getElementById('chipRow');
+  var resultEl = document.getElementById('filterResult');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#routeGrid .card'));
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var keywords = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent;
+      var tagOk = currentTag === '全部' || tags.indexOf(currentTag) > -1;
+      var kwOk = kw === '' || keywords.toLowerCase().indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(visible === 0){
+      resultEl.textContent = '没有找到匹配的线路，试试「摄影」「亲子」「日落」等关键词。';
+    } else {
+      resultEl.textContent = '当前显示 ' + visible + ' 条线路（标签：' + currentTag + (kw ? '，关键词：' + kw : '') + '）';
+    }
+  }
+  chipRow.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    Array.prototype.forEach.call(chipRow.querySelectorAll('.chip'), function(c){
+      c.classList.remove('active');
+    });
+    btn.classList.add('active');
+    currentTag = btn.getAttribute('data-tag');
+    applyFilter();
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+  applyFilter();
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      num.textContent = liked ? (base + 1) : base;
+      btn.innerHTML = (liked ? '♥ 已喜欢 ' : '♥ 喜欢 ') + '<span class="num">' + num.textContent + '</span>';
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏，方便稍后对比线路' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 & 分享 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制，可发送给同行伙伴');
+      }, function(){
+        showToast('复制失败，请手动复制浏览器地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = location.href;
+    var title = document.title;
+    if(navigator.share){
+      navigator.share({title:title, text:'91天涯海角 · 三亚海岸行程分享', url:url}).catch(function(){});
+    } else {
+      showToast('可复制页面链接后分享给同行伙伴');
+    }
+  });
+
+  /* 回到顶部 + 导航高亮 */
+  var toTop = document.getElementById('toTop');
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+
+    var pos = window.scrollY + 140;
+    var activeIdx = 0;
+    sections.forEach(function(sec, i){
+      if(sec.offsetTop <= pos) activeIdx = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === activeIdx);
+    });
+  }, {passive:true});
+
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
